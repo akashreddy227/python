@@ -1,0 +1,4 @@
+#Wap to check person is eligible for vote
+age=int(input("Enter your age: "))
+if age>=18:
+    print("You are eligible for vote")
